@@ -1,5 +1,7 @@
 # License Plate Recognition — end-to-end ML project
 
+**Live demo:** https://dfntiwqkndefmc2jnheh7s.streamlit.app/
+
 Recognises the text on a license plate from a photo, following the
 3-stage approach in Femi Oladeji's Medium article
 *Developing a License Plate Recognition System with Machine Learning
