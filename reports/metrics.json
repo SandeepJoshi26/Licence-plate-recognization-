@@ -1,0 +1,56 @@
+{
+  "task": "license plate character recognition (SVC, 20x20 features)",
+  "characters": "0123456789ABCDEFGHJKLMNPQRSTUVWXYZ",
+  "n_classes": 34,
+  "n_training_samples": 3060,
+  "samples_per_class": 90,
+  "cv_folds": 4,
+  "cv_accuracy_mean": 1.0,
+  "cv_accuracy_folds": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "train_accuracy": 1.0,
+  "model": "SVC(kernel=rbf, C=10, gamma=scale, probability=True)",
+  "samples": {
+    "sample1_ABC1234.png": {
+      "expected": "ABC1234",
+      "predicted": "ABC1234",
+      "correct": true,
+      "plate_bbox": [
+        253,
+        323,
+        295,
+        65
+      ],
+      "mean_confidence": 0.8766333538057912
+    },
+    "sample2_MH12AB1234.png": {
+      "expected": "MH12AB1234",
+      "predicted": "MH12AB1234",
+      "correct": true,
+      "plate_bbox": [
+        253,
+        323,
+        295,
+        65
+      ],
+      "mean_confidence": 0.7073584949577948
+    },
+    "sample3_DL01XY9876.png": {
+      "expected": "DL01XY9876",
+      "predicted": "DL01XY9876",
+      "correct": true,
+      "plate_bbox": [
+        253,
+        323,
+        295,
+        65
+      ],
+      "mean_confidence": 0.8508760081687742
+    }
+  },
+  "sample_accuracy": "3/3"
+}
